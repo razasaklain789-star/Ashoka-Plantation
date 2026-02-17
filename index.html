@@ -3,213 +3,191 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>EcoTech Project - Ashoka Tree</title>
+<title>Ashoka Tree Project 2026</title>
 
 <style>
-*{
-margin:0;
-padding:0;
-box-sizing:border-box;
+html { scroll-behavior: smooth; }
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    overflow-x: hidden;
+    background: antiquewhite;
+    background-size: 400% 400%;
+    animation: gradientBG 12s ease infinite;
+    color: black;
 }
 
-body{
-font-family:Segoe UI, Arial, sans-serif;
-background:#f2f8f2;
-color:#333;
-line-height:1.6;
+@keyframes gradientBG {
+    0% {background-position:0% 50%;}
+    50% {background-position:100% 50%;}
+    100% {background-position:0% 50%;}
 }
 
-/* HERO */
-.hero{
-height:65vh;
-background:url("https://images.unsplash.com/photo-1501004318641-b39e6451bec6") center/cover no-repeat;
-display:flex;
-align-items:center;
-justify-content:center;
-text-align:center;
-color:white;
+/* Falling Leaves */
+.leaf {
+    position: fixed;
+    top: -50px;
+    font-size: 24px;
+    animation: fall linear infinite;
+    opacity: 0.7;
 }
 
-.hero h1{
-font-size:44px;
-background:rgba(0,0,0,0.55);
-padding:25px;
-border-radius:12px;
+@keyframes fall {
+    0% {transform: translateY(0) rotate(0deg);}
+    100% {transform: translateY(100vh) rotate(360deg);}
 }
 
-/* NAV */
-nav{
-background:#1b5e20;
-padding:14px;
-text-align:center;
-position:sticky;
-top:0;
+header {
+    text-align: center;
+    padding: 40px 20px;
 }
 
-nav a{
-color:white;
-margin:0 18px;
-text-decoration:none;
-font-weight:bold;
-letter-spacing:0.5px;
+header h3 {
+    animation: glow 2s infinite alternate;
 }
 
-nav a:hover{
-color:#c8e6c9;
+@keyframes glow {
+    from {text-shadow: 0 0 5px black;}
+    to {text-shadow: 0 0 20px black;}
 }
 
-/* SECTION */
-section{
-max-width:1000px;
-margin:auto;
-padding:50px 20px;
+nav {
+    text-align: center;
+    padding: 15px;
 }
 
-.card{
-background:white;
-padding:28px;
-margin:22px 0;
-border-radius:14px;
-box-shadow:0 6px 12px rgba(0,0,0,0.1);
-transition:0.3s;
+nav a {
+    color: ultra white;
+    margin: 0 20px;
+    text-decoration: none;
+    font-weight: bold;
 }
 
-.card:hover{
-transform:translateY(-6px);
+nav a:hover { color: #c8e6c9; }
+
+section {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 30px;
+    backdrop-filter: blur(10px);
+    background: rgba(255,255,255,0.1);
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+    animation: fadeUp 1.5s ease;
 }
 
-h2{
-color:#1b5e20;
-margin-bottom:12px;
-font-size:26px;
+h2 { color: #333; }
+
+img {
+    width: 100%;
+    border-radius: 12px;
+    margin-top: 20px;
 }
 
-img{
-    height: 500px;
-width:100%;
-border-radius:10px;
-margin-top:18px;
+footer {
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
 }
 
-/* FOOTER */
-footer{
-background:#1b5e20;
-color:white;
-text-align:center;
-padding:18px;
-font-size:14px;
+@keyframes fadeUp {
+    from {opacity:0; transform:translateY(40px);}
+    to {opacity:1; transform:translateY(0);}
 }
-/* RESPONSIVE */
-@media (max-width: 768px){
-
-.hero{
-height:50vh;
-}
-
-.hero h1{
-font-size:26px;
-padding:14px;
-}
-
-nav a{
-display:block;
-margin:8px 0;
-}
-
-section{
-padding:30px 15px;
-}
-
-.card{
-padding:18px;
-}
-
-h2{
-font-size:20px;
-}
-
-img{
-height:auto;
-}
-
-}
-
 </style>
 </head>
 
 <body>
 
-<div class="hero">
-<h1>EcoTech Environmental Project 2026<br>Protect Nature • Protect Life</h1>
-</div>
+<!-- Falling Leaves -->
+<div class="leaf" style="left:10%; animation-duration:10s;">🍃</div>
+<div class="leaf" style="left:30%; animation-duration:14s;">🍃</div>
+<div class="leaf" style="left:50%; animation-duration:12s;">🍃</div>
+<div class="leaf" style="left:70%; animation-duration:16s;">🍃</div>
+<div class="leaf" style="left:90%; animation-duration:11s;">🍃</div>
+
+<header>
+    <h1>Ashoka Tree Project 2026</h1>
+    <h3>Jharkhand Rai University | B.Tech CSE (2025–2029)</h3>
+</header>
 
 <nav>
-<a href="#about">About</a>
-<a href="#importance">Importance</a>
-<a href="#benefits">Benefits</a>
-<a href="#team">Team</a>
+    <a href="#about">About Tree</a>
+    <a href="#uses">Uses</a>
+    <a href="#students">Students</a>
 </nav>
 
 <section id="about">
-<div class="card">
-<h2>About the Ashoka Tree</h2>
-<p>
-The Ashoka tree (Saraca asoca) is a sacred evergreen tree native to India.
-It is admired for its vibrant orange-red flowers and deep cultural value.
-For centuries, it has been associated with healing, beauty, and environmental balance.
-Planting Ashoka trees helps preserve biodiversity and promotes a healthier ecosystem.
-</p>
-<img src="https://i.pinimg.com/1200x/df/50/bf/df50bf3e550f0286014ec6aff64989da.jpg">
-</div>
+    <h2>Botanical & Vernacular Names</h2>
+    <p><strong>English Name:</strong> Ashoka Tree</p>
+    <p><strong>Hindi Name:</strong> अशोक वृक्ष</p>
+    <p><strong>Sanskrit Name:</strong> अशोकः (Ashokah)</p>
+    <p><strong>Botanical Name:</strong> Saraca asoca</p>
+
+    <h2>About (English)</h2>
+    <p>
+        The Ashoka Tree is a sacred evergreen tree native to India.
+        It is known for its fragrant orange-red flowers and medicinal properties.
+        It has great importance in Ayurveda and Indian culture.
+    </p>
+
+    <h2>अशोक वृक्ष (Hindi)</h2>
+    <p>
+        अशोक वृक्ष एक पवित्र और सदाबहार पेड़ है जो भारत में व्यापक रूप से पाया जाता है।
+        इसके सुंदर फूल और औषधीय गुण इसे विशेष बनाते हैं।
+    </p>
+
+    <img src="https://upload.wikimedia.org/wikipedia/commons/3/3a/Saraca_asoca_flowers.jpg">
 </section>
 
-<section id="importance">
-<div class="card">
-<h2>Environmental Importance</h2>
-<ul>
-<li>Absorbs carbon dioxide and improves air quality</li>
-<li>Provides shade and reduces urban heat</li>
-<li>Supports birds, insects, and biodiversity</li>
-<li>Prevents soil erosion and strengthens green cover</li>
-</ul>
-</div>
+<!-- NEW USES SECTION -->
+<section id="uses">
+    <h2>Uses of Ashoka Tree</h2>
+
+    <h3>Uses in English</h3>
+    <ul>
+        <li>Widely used in Ayurvedic medicine.</li>
+        <li>Helps in treating women's health issues.</li>
+        <li>Used for skin disorders and pain relief.</li>
+        <li>Planted for ornamental and religious purposes.</li>
+    </ul>
+
+    <h3>अशोक वृक्ष के उपयोग (Hindi)</h3>
+    <ul>
+        <li>आयुर्वेदिक चिकित्सा में उपयोग।</li>
+        <li>महिलाओं के स्वास्थ्य उपचार में सहायक।</li>
+        <li>त्वचा रोग और दर्द में लाभकारी।</li>
+        <li>धार्मिक और सजावटी पौधे के रूप में लगाया जाता है।</li>
+    </ul>
+
+    <h3>संस्कृत में उपयोग</h3>
+    <p>
+        अशोकः आयुर्वेदे बहुपयोगी औषधि वृक्षः अस्ति।
+        स्त्रीरोगनाशकः, शोथहरः तथा वेदनाशामकः।
+    </p>
 </section>
 
-<section id="benefits">
-<div class="card">
-<h2>Medicinal Benefits</h2>
-<p>
-The Ashoka tree holds an important place in traditional Ayurvedic medicine.
-Its bark and flowers are known for their therapeutic properties,
-helping to maintain natural balance and overall wellness.
-It is considered one of the most valuable medicinal trees in India.
-</p>
-</div>
-</section>
-
-<section id="team">
-<div class="card">
-<h2>Project Team</h2>
-<ol>
-
-          <li>Md Aariz - BT/CSE/25/168</li>
-            <li>Yasir Raza - BT/CSE/25/156</li>
-            <li>Murtuza Ashraf - BT/CSE/25/169</li>
-            <li>Raza Rehman - BT/CSE/25/173</li>
-            <li>Saklain Raza - BT/CSE/25/157</li>
-            <li>Arsalan - BT/CSE/25/185</li>
-            <li>Anfal Hasan - BT/CSE/25/186</li>
-            <li>Chotu Kumar - BT/CSE/25/196</li>
-            <li>Arpit Kumar - BT/CSE/25/190</li>
-            <li>Sandeep Kumar - BT/CSE/25/155</li>
-            <li>Asfak Ansari - BT/CSE/25/192</li>
-            <li>Md Sameer - BT/CSE/25/160</li>
-</ol>
-</div>
+<section id="students">
+    <h2>Student Contributors</h2>
+    <ol>
+        <li>Yasir Raza - BT/CSE/25/156</li>
+        <li>Murtuza Ashraf - BT/CSE/25/169</li>
+        <li>Raza Rehman - BT/CSE/25/173</li>
+        <li>Saklain Raza - BT/CSE/25/157</li>
+        <li>Arsalan - BT/CSE/25/185</li>
+        <li>Anfal Hasan - BT/CSE/25/186</li>
+        <li>Chotu Kumar - BT/CSE/25/196</li>
+        <li>Arpit Kumar - BT/CSE/25/190</li>
+        <li>Sandeep Kumar - BT/CSE/25/155</li>
+        <li>Md Aariz - BT/CSE/25/168</li>
+        <li>Asfak Ansari - BT/CSE/25/192</li>
+        <li>Md Sameer - BT/CSE/25/160</li>
+    </ol>
 </section>
 
 <footer>
-© 2026 EcoTech Project | Environmental Awareness Initiative
+    © 2026 Ashoka Tree Project | Jharkhand Rai University | Developed by Md Ariz
 </footer>
 
 </body>
